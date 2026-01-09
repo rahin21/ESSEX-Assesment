@@ -7,7 +7,7 @@ const RestaurantList = () => {
   useEffect(() => {
     fetch("https://gist.githubusercontent.com/deliveroo-interviews/fc29b2ae38280bf30f4d022a68f96a86/raw/497f74503512fc1a873c9d9eb7d3a655ebadf138/web_restaurant_list.json")
       .then((response) => response.json())
-      .then((data) => setRestaurants(data))
+      .then((data) => setRestaurants(data.body.restaurants))
       .catch((error) => console.error("Error fetching data:", error));
   }, []);
 
