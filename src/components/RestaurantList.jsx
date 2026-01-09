@@ -3,7 +3,7 @@ import RestaurantCard from "./RestaurantCard";
 
 const RestaurantList = () => {
   const [restaurants, setRestaurants] = useState([]);
-
+// used fetch funtion to call the api and the ui was previoously stuctured so I just tweaked some parts. That's it.
   useEffect(() => {
     fetch("https://gist.githubusercontent.com/deliveroo-interviews/fc29b2ae38280bf30f4d022a68f96a86/raw/497f74503512fc1a873c9d9eb7d3a655ebadf138/web_restaurant_list.json")
       .then((response) => response.json())
